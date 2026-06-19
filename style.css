@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#e6ecff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.card{
+    width:400px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hero{
+    background:#3c34e6;
+}
+
+.hero img{
+    width:100%;
+    display:block;
+}
+
+.content{
+    padding:35px 30px;
+    text-align:center;
+}
+
+.content h1{
+    color:#1f2858;
+    margin-bottom:20px;
+}
+
+.description{
+    color:#6c7293;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.plan-box{
+    background:#f5f7ff;
+    padding:18px;
+    border-radius:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.plan-info{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.icon{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#e8ebff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+}
+
+.plan-info h3{
+    color:#1f2858;
+    margin-bottom:4px;
+}
+
+.plan-info p{
+    color:#777;
+}
+
+.plan-box a{
+    color:#3c34e6;
+    font-weight:bold;
+}
+
+.payment-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#3c34e6;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 10px 20px rgba(60,52,230,0.3);
+}
+
+.payment-btn:hover{
+    opacity:0.9;
+}
+
+.cancel{
+    display:block;
+    margin-top:25px;
+    text-decoration:none;
+    color:#6c7293;
+    font-weight:600;
+}
